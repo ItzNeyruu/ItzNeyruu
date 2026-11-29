@@ -17,19 +17,21 @@ Hobbies  : Sleeping
 ```
 
 ### 🛠️ Tech & Tools
-<p align="left">
-  <a href="[https://skillicons.dev](https://skillicons.dev)">
-    <img src="[https://skillicons.dev/icons?i=arch,linux,cpp,git,vscode&theme=dark](https://skillicons.dev/icons?i=arch,linux,cpp,git,vscode&theme=dark)" />
-  </a>
-</p>
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Shell Script](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
 
 ### 🚀 Featured Project
-<a href="[https://github.com/ItzNeyruu/vortexmono](https://github.com/ItzNeyruu/vortexmono)">
-  <img src="[https://github-readme-stats.vercel.app/api/pin/?username=ItzNeyruu&repo=vortexmono&theme=catppuccin_mocha&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=ItzNeyruu&repo=vortexmono&theme=catppuccin_mocha&hide_border=true)" />
-</a>
+* **[mono75-v1-linux](https://github.com/ItzNeyruu/mono75-v1-linux)** — Unofficial Linux control center untuk keyboard mekanikal VortexSeries Mono 75 v1 (lighting, keybinds, macros, key tester, & smart utilities).
+
+---
 
 ### 📊 Stats
 <p align="left">
-  <img height="150" src="[https://github-readme-stats.vercel.app/api?username=ItzNeyruu&show_icons=true&theme=catppuccin_mocha&hide_border=true](https://github-readme-stats.vercel.app/api?username=ItzNeyruu&show_icons=true&theme=catppuccin_mocha&hide_border=true)" />
-  <img height="150" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ItzNeyruu&layout=compact&theme=catppuccin_mocha&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ItzNeyruu&layout=compact&theme=catppuccin_mocha&hide_border=true)" />
+  <img src="https://streak-stats.demolab.com?user=ItzNeyruu&theme=catppuccin-mocha&hide_border=true" alt="GitHub Streak" />
 </p>
