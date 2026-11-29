@@ -27,7 +27,7 @@ Hobbies  : Sleeping
 ---
 
 ### 🚀 Featured Project
-* **[mono75-v1-linux](https://github.com/ItzNeyruu/mono75-v1-linux)** — Unofficial Linux control center untuk keyboard mekanikal VortexSeries Mono 75 v1 (lighting, keybinds, macros, key tester, & smart utilities).
+* **[mono75-v1-linux](https://github.com/ItzNeyruu/mono75-v1-linux)** — Unofficial Linux control center for the VortexSeries Mono 75 v1 (1a2c:6380) mechanical keyboard — lighting, keybinds, macros, key tester, and smart utilities.
 
 ---
 
