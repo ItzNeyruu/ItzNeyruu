@@ -1,16 +1,18 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ItzNeyruu/ItzNeyruu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Header Typing SVG (Bisa ganti teksnya di URL) -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=89B4FA&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+ItzNeyruu+%F0%9F%91%8B;Linux+Tinkerer+%26+Kernel+Tuner;USB+HID+Reverse+Engineering;OpenCore+Hackintosh+Builder" alt="Typing SVG" />
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### `neyruu@archlinux`
+```text
+       /\          OS       : Arch Linux / CachyOS (KDE Plasma Wayland)
+      /  \         Shell    : fish
+     /\   \        Focus    : Hardware Reverse Engineering, Linux Drivers, Hackintosh
+    /      \       Hardware : Ryzen 7 6800H | Radeon 680M | Vortex Mono 75
+   /   ,,   \      Hobbies  : System Tuning, OpenCore EFI, Minecraft (Java)
+  /   |  |  -\
+ /_-''    ''-_\
