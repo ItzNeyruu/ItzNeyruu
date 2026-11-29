@@ -7,12 +7,10 @@
 
 ---
 
-### `neyruu@archlinux`
+### `ItzNeyruu@Github`
 ```text
-       /\          OS       : Arch Linux / CachyOS (KDE Plasma Wayland)
-      /  \         From     : Indonesia (Bali)
-     /\   \        Focus    : Hardware Reverse Engineering, Linux Drivers
-    /      \       Laptop   : Axioo Hype 7 AMD X8
-   /   ,,   \      Hobbies  : Sleeping
-  /   |  |  -\
- /_-''    ''-_\
+OS       : Arch Linux / CachyOS (KDE Plasma Wayland)
+From     : Indonesia (Bali)
+Focus    : Hardware Reverse Engineering, Linux Drivers
+Laptop   : Axioo Hype 7 AMD X8
+Hobbies  : Sleeping
