@@ -14,6 +14,7 @@ From     : Indonesia (Bali)
 Focus    : Hardware Reverse Engineering, Linux Drivers
 Laptop   : Axioo Hype 7 AMD X8
 Hobbies  : Sleeping
+```
 
 ### 🛠️ Tech & Tools
 <p align="left">
