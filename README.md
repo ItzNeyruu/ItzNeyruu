@@ -9,11 +9,11 @@
 
 ### `ItzNeyruu@Github`
 ```text
-OS       : Arch Linux / CachyOS (KDE Plasma Wayland)
-From     : Indonesia (Bali)
-Focus    : Hardware Reverse Engineering, Linux Drivers
-Laptop   : Axioo Hype 7 AMD X8
-Hobbies  : Sleeping
+       |\_/|   _,,,---,,_          OS      : Arch Linux / CachyOS (KDE Plasma Wayland)
+ZZZzz /,`.-'`'    -.   ;-;;,__     From    : Indonesia (Bali)
+      |,4-  ) )-,_. ,\ (   `'-'    Focus   : Hardware Reverse Engineering, Linux Drivers
+     '---''(_/--'  `-'\_)          Laptop  : Axioo Hype 7 AMD X8
+                                   Hobbies : Sleeping
 ```
 
 ### 🛠️ Tech & Tools
