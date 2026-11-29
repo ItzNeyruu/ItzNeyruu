@@ -35,3 +35,9 @@ Hobbies  : Sleeping
 <p align="left">
   <img src="https://streak-stats.demolab.com?user=ItzNeyruu&theme=catppuccin-mocha&hide_border=true" alt="GitHub Streak" />
 </p>
+
+---
+
+### 🌐 Connect
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@neyruuhere_)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/novaadi___)
